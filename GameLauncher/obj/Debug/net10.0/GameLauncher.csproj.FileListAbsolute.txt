@@ -1,0 +1,15 @@
+E:\Rider\LearningLiteNetLib\GameLauncher\bin\Debug\net10.0\GameLauncher.exe
+E:\Rider\LearningLiteNetLib\GameLauncher\bin\Debug\net10.0\GameLauncher.deps.json
+E:\Rider\LearningLiteNetLib\GameLauncher\bin\Debug\net10.0\GameLauncher.runtimeconfig.json
+E:\Rider\LearningLiteNetLib\GameLauncher\bin\Debug\net10.0\GameLauncher.dll
+E:\Rider\LearningLiteNetLib\GameLauncher\bin\Debug\net10.0\GameLauncher.pdb
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\GameLauncher.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\GameLauncher.AssemblyInfoInputs.cache
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\GameLauncher.AssemblyInfo.cs
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\GameLauncher.csproj.CoreCompileInputs.cache
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\GameLauncher.sourcelink.json
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\GameLauncher.dll
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\refint\GameLauncher.dll
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\GameLauncher.pdb
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\GameLauncher.genruntimeconfig.cache
+E:\Rider\LearningLiteNetLib\GameLauncher\obj\Debug\net10.0\ref\GameLauncher.dll

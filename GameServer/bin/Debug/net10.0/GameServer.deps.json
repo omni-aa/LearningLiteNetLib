@@ -11,7 +11,7 @@
           "LiteNetLib": "1.3.5",
           "MessagePack": "3.1.4",
           "MessagePack.Annotations": "3.1.4",
-          "Shared": "1.0.0"
+          "ServerLibrary": "1.0.0"
         },
         "runtime": {
           "GameServer.dll": {}
@@ -53,13 +53,13 @@
           }
         }
       },
-      "Shared/1.0.0": {
+      "ServerLibrary/1.0.0": {
         "dependencies": {
           "MessagePack": "3.1.4",
           "MessagePack.Annotations": "3.1.4"
         },
         "runtime": {
-          "Shared.dll": {
+          "ServerLibrary.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -101,7 +101,7 @@
       "path": "microsoft.net.stringtools/17.11.4",
       "hashPath": "microsoft.net.stringtools.17.11.4.nupkg.sha512"
     },
-    "Shared/1.0.0": {
+    "ServerLibrary/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

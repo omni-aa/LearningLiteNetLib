@@ -23,4 +23,9 @@ public class PacketSender
         foreach (var session in sessions)
             Send(session.Peer, type, packet);
     }
+    // 🔹 New method for sending AuthPacket
+    public void SendAuth(NetPeer peer, string token)
+    {
+        Send(peer, PacketType.Auth, new AuthPacket { Token = token });
+    }
 }

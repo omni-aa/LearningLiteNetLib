@@ -6,6 +6,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerLibrary", "ServerLibr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientLibrary", "ClientLibrary\ClientLibrary.csproj", "{60622F69-F12F-4D36-BE57-B4FEC50C40CE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthServer", "AuthServer\AuthServer.csproj", "{68985699-D235-4EA0-A832-F4F1219595C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameLauncher", "GameLauncher\GameLauncher.csproj", "{490023FB-B956-4A42-BCD3-C1E4FFA4E5A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerListAPI", "ServerListAPI\ServerListAPI.csproj", "{580F0EC6-C03D-41E7-B808-F29FF286A5F9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +30,17 @@ Global
 		{60622F69-F12F-4D36-BE57-B4FEC50C40CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{60622F69-F12F-4D36-BE57-B4FEC50C40CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{60622F69-F12F-4D36-BE57-B4FEC50C40CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68985699-D235-4EA0-A832-F4F1219595C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68985699-D235-4EA0-A832-F4F1219595C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68985699-D235-4EA0-A832-F4F1219595C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68985699-D235-4EA0-A832-F4F1219595C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{490023FB-B956-4A42-BCD3-C1E4FFA4E5A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{490023FB-B956-4A42-BCD3-C1E4FFA4E5A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{490023FB-B956-4A42-BCD3-C1E4FFA4E5A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{490023FB-B956-4A42-BCD3-C1E4FFA4E5A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{580F0EC6-C03D-41E7-B808-F29FF286A5F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{580F0EC6-C03D-41E7-B808-F29FF286A5F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{580F0EC6-C03D-41E7-B808-F29FF286A5F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{580F0EC6-C03D-41E7-B808-F29FF286A5F9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

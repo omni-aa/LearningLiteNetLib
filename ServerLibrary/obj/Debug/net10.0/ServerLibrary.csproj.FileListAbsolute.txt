@@ -1,0 +1,13 @@
+E:\Rider\LearningLiteNetLib\ServerLibrary\bin\Debug\net10.0\ServerLibrary.deps.json
+E:\Rider\LearningLiteNetLib\ServerLibrary\bin\Debug\net10.0\ServerLibrary.dll
+E:\Rider\LearningLiteNetLib\ServerLibrary\bin\Debug\net10.0\ServerLibrary.pdb
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ServerLibrary.csproj.AssemblyReference.cache
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ServerLibrary.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ServerLibrary.AssemblyInfoInputs.cache
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ServerLibrary.AssemblyInfo.cs
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ServerLibrary.csproj.CoreCompileInputs.cache
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ServerLibrary.sourcelink.json
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ServerLibrary.dll
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\refint\ServerLibrary.dll
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ServerLibrary.pdb
+E:\Rider\LearningLiteNetLib\ServerLibrary\obj\Debug\net10.0\ref\ServerLibrary.dll
