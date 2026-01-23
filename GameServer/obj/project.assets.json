@@ -65,7 +65,7 @@
           }
         }
       },
-      "Shared/1.0.0": {
+      "ServerLibrary/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
         "dependencies": {
@@ -73,10 +73,10 @@
           "MessagePack.Annotations": "3.1.4"
         },
         "compile": {
-          "bin/placeholder/Shared.dll": {}
+          "bin/placeholder/ServerLibrary.dll": {}
         },
         "runtime": {
-          "bin/placeholder/Shared.dll": {}
+          "bin/placeholder/ServerLibrary.dll": {}
         }
       }
     }
@@ -182,10 +182,10 @@
         "ref/netstandard2.0/Microsoft.NET.StringTools.xml"
       ]
     },
-    "Shared/1.0.0": {
+    "ServerLibrary/1.0.0": {
       "type": "project",
-      "path": "../Shared/Shared.csproj",
-      "msbuildProject": "../Shared/Shared.csproj"
+      "path": "../ServerLibrary/ServerLibrary.csproj",
+      "msbuildProject": "../ServerLibrary/ServerLibrary.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -193,7 +193,7 @@
       "LiteNetLib >= 1.3.5",
       "MessagePack >= 3.1.4",
       "MessagePack.Annotations >= 3.1.4",
-      "Shared >= 1.0.0"
+      "ServerLibrary >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -229,8 +229,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "E:\\Rider\\LearningLiteNetLib\\Shared\\Shared.csproj": {
-              "projectPath": "E:\\Rider\\LearningLiteNetLib\\Shared\\Shared.csproj"
+            "E:\\Rider\\LearningLiteNetLib\\ServerLibrary\\ServerLibrary.csproj": {
+              "projectPath": "E:\\Rider\\LearningLiteNetLib\\ServerLibrary\\ServerLibrary.csproj"
             }
           }
         }
