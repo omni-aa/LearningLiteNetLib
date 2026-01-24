@@ -13,20 +13,77 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="18b7dc68-b97f-4ece-aedc-22e795bd3534" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LearningLiteNetLib/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LearningLiteNetLib/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/AuthServer.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/AuthServer.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.exe" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.runtimeconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.runtimeconfig.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/AuthServer.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/AuthServer.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/AuthServer.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/AuthServer.csproj.nuget.g.props" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/AuthServer.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/AuthServer.csproj.nuget.g.targets" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.csproj.FileListAbsolute.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.genruntimeconfig.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.genruntimeconfig.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/apphost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/ref/AuthServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/ref/AuthServer.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/refint/AuthServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/refint/AuthServer.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rpswa.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rpswa.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/project.packagespec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AuthServer/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ClientLibrary/App.config" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/App.config" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ClientLibrary/ClientLibrary.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/ClientLibrary.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ClientLibrary/packages.config" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/packages.config" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/GameLauncher.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/GameLauncher.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.exe" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.FileListAbsolute.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/apphost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/ref/GameLauncher.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/ref/GameLauncher.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/refint/GameLauncher.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/refint/GameLauncher.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/GameLauncher.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/GameLauncher.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/project.packagespec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/GameServer.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/GameServer.csproj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/Handlers/AuthHandler.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/Handlers/AuthHandler.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/Network/PacketSender.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/Network/PacketSender.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/PlayerManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/PlayerManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.deps.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.exe" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/Shared.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/Shared.pdb" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/ServerLibrary.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/ServerLibrary.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/ServerLibrary.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.assets.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.AssemblyReference.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.CoreCompileInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.FileListAbsolute.txt" afterDir="false" />
@@ -36,15 +93,72 @@
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/apphost.exe" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/ref/GameServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/ref/GameServer.dll" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/refint/GameServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/refint/GameServer.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/obj/GameServer.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/GameServer.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LearningLiteNetLib.sln" beforeDir="false" afterPath="$PROJECT_DIR$/LearningLiteNetLib.sln" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/Packets/AuthPacket.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/Packets/AuthPacket.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/Packets/MOTDPacket.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/Packets/MOTDPacket.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/Packets/PlayerJoinedPacket.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/Packets/PlayerJoinedPacket.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/Packets/WelcomePacket.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/Packets/WelcomePacket.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/GameServer/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/ServerLibrary.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/ServerLibrary.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ref/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ref/ServerLibrary.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/refint/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/refint/ServerLibrary.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/ServerLibrary.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/ServerLibrary.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/ServerListAPI.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/ServerListAPI.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.csproj.FileListAbsolute.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/apphost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ref/ServerListAPI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ref/ServerListAPI.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/refint/ServerListAPI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/refint/ServerListAPI.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rpswa.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rpswa.dswa.cache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/ServerListAPI.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/ServerListAPI.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/project.packagespec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/.signature.p7s" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/Icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/LICENSE.TXT" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/Microsoft.Bcl.AsyncInterfaces.8.0.0.nupkg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/PACKAGE.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/THIRD-PARTY-NOTICES.TXT" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/buildTransitive/net461/Microsoft.Bcl.AsyncInterfaces.targets" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/buildTransitive/net462/_._" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/lib/net462/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/lib/net462/Microsoft.Bcl.AsyncInterfaces.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/lib/netstandard2.0/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/lib/netstandard2.0/Microsoft.Bcl.AsyncInterfaces.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.8.0.0/useSharedDesignerContext.txt" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,6 +184,7 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/AuthServer/AuthDbContext.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/AuthServer/Services/TokenService.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/ClientLibrary/src/PacketSecurity.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/GameLauncher/Program.cs" root0="FORCE_HIGHLIGHTING" />
@@ -101,9 +216,10 @@
     ".NET Project.GameServer.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "Version2.0",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -113,7 +229,7 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected=".NET Project.GameServer">
+  <component name="RunManager" selected=".NET Launch Settings Profile.ServerListAPI: http">
     <configuration name="GameLauncher" type="DotNetProject" factoryName=".NET Project">
       <option name="EXE_PATH" value="" />
       <option name="PROGRAM_PARAMETERS" value="" />
@@ -230,6 +346,7 @@
       <updated>1769136817084</updated>
       <workItem from="1769136817776" duration="8153000" />
       <workItem from="1769200581808" duration="7046000" />
+      <workItem from="1769233486104" duration="2603000" />
     </task>
     <task id="LOCAL-00001" summary="Adding Split DLL Libraries">
       <option name="closed" value="true" />

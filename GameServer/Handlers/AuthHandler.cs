@@ -34,15 +34,16 @@ public class AuthHandler
             return;
         }
 
-        bool valid = await ValidateToken(auth.Token);
-        if (!valid)
+        var userId = await ValidateToken(auth.Token);
+        if (userId == 0)
         {
-            Console.WriteLine($"Player attempted login with invalid token: {auth.Token}");
+            Console.WriteLine($"Invalid token from peer {peer.Id}");
             peer.Disconnect();
             return;
         }
 
-        var session = players.CreateSession(peer);
+        // Use actual userId from AuthServer
+        var session = players.CreateSession(peer, userId);
         Console.WriteLine($"Player {session.PlayerId} authenticated");
 
         // Send welcome packets
@@ -51,9 +52,10 @@ public class AuthHandler
             PlayerId = session.PlayerId,
             Message = "Welcome to the world!"
         });
-        sender.Send(peer,PacketType.MOTD ,new MOTDPacket
+
+        sender.Send(peer, PacketType.MOTD, new MOTDPacket
         {
-            Message = "Iris Xinmei Mckenney Adorablee !!! "
+            Message = "Iris Xinmei Mckenney Adorablee !!!"
         });
 
         sender.Broadcast(PacketType.PlayerJoined, new PlayerJoinedPacket
@@ -62,7 +64,7 @@ public class AuthHandler
         }, players.GetAllSessions());
     }
 
-    private async Task<bool> ValidateToken(string token)
+    private async Task<int> ValidateToken(string token)
     {
         using var client = new HttpClient();
         client.DefaultRequestHeaders.Add("X-Token", token);
@@ -70,19 +72,23 @@ public class AuthHandler
         try
         {
             var response = await client.GetAsync(AUTH_SERVER_VALIDATE_URL);
-            if (!response.IsSuccessStatusCode) return false;
+            if (!response.IsSuccessStatusCode) return 0;
 
             var json = await response.Content.ReadAsStringAsync();
             var result = JsonSerializer.Deserialize<ValidateResponse>(json,
                 new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
 
-            return result?.Valid ?? false;
+            return result?.Valid == true ? result.UserId : 0;
         }
         catch
         {
-            return false;
+            return 0;
         }
     }
 
-    private record ValidateResponse { public bool Valid { get; init; } }
+    private record ValidateResponse
+    {
+        public bool Valid { get; init; }
+        public int UserId { get; init; }
+    }
 }

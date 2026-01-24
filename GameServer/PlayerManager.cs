@@ -1,15 +1,17 @@
-﻿using System.Collections.Generic;
-using LiteNetLib;
+﻿using LiteNetLib;
+using System.Collections.Generic;
 
 public class PlayerManager
 {
     private readonly Dictionary<NetPeer, PlayerSession> _sessions = new();
-    private int _nextPlayerId = 1;
+    
+    // Remove the old _nextPlayerId, we now use real userId
+    // private int _nextPlayerId = 1;
 
-    public PlayerSession CreateSession(NetPeer peer)
+    // ✅ Updated CreateSession
+    public PlayerSession CreateSession(NetPeer peer, int userId)
     {
-        int playerId = _nextPlayerId++;
-        var session = new PlayerSession(playerId, peer);
+        var session = new PlayerSession(userId, peer);
         _sessions[peer] = session;
         return session;
     }
