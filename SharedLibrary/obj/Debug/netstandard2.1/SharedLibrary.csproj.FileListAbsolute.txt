@@ -1,0 +1,11 @@
+E:\Rider\LearningLiteNetLib\SharedLibrary\bin\Debug\netstandard2.1\SharedLibrary.deps.json
+E:\Rider\LearningLiteNetLib\SharedLibrary\bin\Debug\netstandard2.1\SharedLibrary.dll
+E:\Rider\LearningLiteNetLib\SharedLibrary\bin\Debug\netstandard2.1\SharedLibrary.pdb
+E:\Rider\LearningLiteNetLib\SharedLibrary\obj\Debug\netstandard2.1\SharedLibrary.csproj.AssemblyReference.cache
+E:\Rider\LearningLiteNetLib\SharedLibrary\obj\Debug\netstandard2.1\SharedLibrary.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rider\LearningLiteNetLib\SharedLibrary\obj\Debug\netstandard2.1\SharedLibrary.AssemblyInfoInputs.cache
+E:\Rider\LearningLiteNetLib\SharedLibrary\obj\Debug\netstandard2.1\SharedLibrary.AssemblyInfo.cs
+E:\Rider\LearningLiteNetLib\SharedLibrary\obj\Debug\netstandard2.1\SharedLibrary.csproj.CoreCompileInputs.cache
+E:\Rider\LearningLiteNetLib\SharedLibrary\obj\Debug\netstandard2.1\SharedLibrary.sourcelink.json
+E:\Rider\LearningLiteNetLib\SharedLibrary\obj\Debug\netstandard2.1\SharedLibrary.dll
+E:\Rider\LearningLiteNetLib\SharedLibrary\obj\Debug\netstandard2.1\SharedLibrary.pdb

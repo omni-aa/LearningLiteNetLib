@@ -1,67 +1,53 @@
-﻿using System;
-using System.Collections.Generic;
-using LiteNetLib;
-using MessagePack;
-using ServerLibrary;
-using Shared;
+﻿using LiteNetLib;
+using SharedLibrary;
 
-public class PacketManager
+namespace GameServer.Network
 {
-    public delegate void Handler(NetPeer peer, byte[] payload);
-    private readonly Dictionary<PacketType, Handler> handlers = new();
-
-    public void Register(PacketType type, Handler handler)
+    public class PacketManager : IPacketManager
     {
-        handlers[type] = handler;
-    }
-
-    public void Handle(NetPeer peer, PacketType type, byte[] payload)
-    {
-        if (!handlers.TryGetValue(type, out var handler))
+        private readonly Dictionary<PacketType, Action<NetPeer, byte[]>> _handlers;
+        
+        public PacketManager()
         {
-            Console.WriteLine($"Unhandled packet {type}");
-            return;
+            _handlers = new Dictionary<PacketType, Action<NetPeer, byte[]>>();
+            Console.WriteLine($"=== PacketManager Created ===");
+            Console.WriteLine($"Instance HashCode: {this.GetHashCode()}");
         }
-
-        handler(peer, payload);
-    }
-
-    public void HandleIncoming(NetPeer peer, byte[] receivedData)
-    {
-        if (receivedData.Length < 32)
+        
+        public void Register(PacketType type, Action<NetPeer, byte[]> handler)
         {
-            Console.WriteLine($"Packet too short from peer {peer.Id}");
-            peer.Disconnect();
-            return;
+            _handlers[type] = handler;
+            Console.WriteLine($"✓ Registered handler for: {type}");
         }
-
-        byte[] hmac = new byte[32];
-        byte[] encrypted = new byte[receivedData.Length - 32];
-
-        Array.Copy(receivedData, 0, hmac, 0, 32);
-        Array.Copy(receivedData, 32, encrypted, 0, encrypted.Length);
-
-        if (!PacketSecurity.Verify(encrypted, hmac))
+        
+        public void Unregister(PacketType type)
         {
-            Console.WriteLine($"HMAC verification failed from peer {peer.Id}");
-            peer.Disconnect();
-            return;
+            _handlers.Remove(type);
         }
-
-        byte[] packetData = PacketSecurity.Decrypt(encrypted);
-        PacketType type = (PacketType)packetData[0];
-        byte[] payload = new byte[packetData.Length - 1];
-        Array.Copy(packetData, 1, payload, 0, payload.Length);
-
-        Handle(peer, type, payload);
-    }
-
-    public static byte[] Serialize<T>(PacketType type, T packet)
-    {
-        byte[] data = MessagePackSerializer.Serialize(packet);
-        byte[] buffer = new byte[data.Length + 1];
-        buffer[0] = (byte)type;
-        Array.Copy(data, 0, buffer, 1, data.Length);
-        return buffer;
+        
+        public bool HasHandler(PacketType type) 
+        {
+            return _handlers.ContainsKey(type);
+        }
+        
+        public void HandlePacket(PacketType type, NetPeer peer, byte[] payload)
+        {
+            if (_handlers.TryGetValue(type, out var handler))
+            {
+                Console.WriteLine($"Handling {type} packet from peer {peer.Id}");
+                try
+                {
+                    handler(peer, payload);
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"Error handling packet {type}: {ex.Message}\n{ex.StackTrace}");
+                }
+            }
+            else
+            {
+                Console.WriteLine($"✗ No handler registered for packet type: {type}");
+            }
+        }
     }
 }
