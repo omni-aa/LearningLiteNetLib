@@ -13,302 +13,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="18b7dc68-b97f-4ece-aedc-22e795bd3534" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/GameServer/Network/AuthHandler.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/GameServer/Network/WorldHandler.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/GameServer/Shared/PacketSecurity.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LearningLiteNetLib/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LearningLiteNetLib/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/AuthServer.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/AuthServer.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.exe" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/bin/Debug/net10.0/AuthServer.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/AuthServer.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/AuthServer.csproj.nuget.dgspec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/AuthServer.sourcelink.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/ref/AuthServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/ref/AuthServer.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/refint/AuthServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/refint/AuthServer.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/AuthServer/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AuthServer/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/AuthServer/obj/rider.project.restore.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/App.config" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/App.config" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/ClientLibrary.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/ClientLibrary.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.dll.config" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.dll.config" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/ClientLibrary.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/Microsoft.Bcl.AsyncInterfaces.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/Microsoft.Bcl.AsyncInterfaces.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/Microsoft.Bcl.AsyncInterfaces.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Buffers.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Buffers.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Buffers.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Buffers.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Memory.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Memory.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Memory.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Memory.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Numerics.Vectors.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Numerics.Vectors.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Numerics.Vectors.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Numerics.Vectors.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Runtime.CompilerServices.Unsafe.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Runtime.CompilerServices.Unsafe.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Runtime.CompilerServices.Unsafe.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Runtime.CompilerServices.Unsafe.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Threading.Tasks.Extensions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Threading.Tasks.Extensions.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Threading.Tasks.Extensions.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/bin/Debug/System.Threading.Tasks.Extensions.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.csproj.FileListAbsolute.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/obj/Debug/ClientLibrary.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/packages.config" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/packages.config" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/src/PacketSecurity.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/src/PacketType.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/src/Packets/AuthPacket.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/src/Packets/MOTDPacket.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/src/Packets/PlayerJoinedPacket.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ClientLibrary/src/Packets/WelcomePacket.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/GameLauncher.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/GameLauncher.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.deps.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.exe" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/bin/Debug/net10.0/GameLauncher.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.csproj.FileListAbsolute.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/GameLauncher.sourcelink.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/ref/GameLauncher.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/ref/GameLauncher.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/refint/GameLauncher.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/Debug/net10.0/refint/GameLauncher.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/GameLauncher.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/GameLauncher.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/GameLauncher.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/GameLauncher.csproj.nuget.g.targets" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameLauncher/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameLauncher/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/GameLauncher/obj/rider.project.restore.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/GameServer.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/GameServer.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/GameServer.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/GameServer.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/Handlers/AuthHandler.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/Handlers/WorldHandler.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/Models/PlayerSession.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/Network/NetworkManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/Network/NetworkManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/Network/PacketManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/Network/PacketManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/Network/PacketSender.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/Network/PacketSender.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/PlayerManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/Network/PlayerManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/Security/PacketSecurity.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.deps.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.exe" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/GameServer.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/ServerLibrary.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/ServerLibrary.pdb" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/System.Diagnostics.EventLog.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/System.Diagnostics.EventLog.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.Messages.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/bin/Debug/net10.0/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.csproj.FileListAbsolute.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/GameServer.sourcelink.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/ref/GameServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/ref/GameServer.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/refint/GameServer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/Debug/net10.0/refint/GameServer.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/GameServer.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/GameServer.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/GameServer.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/GameServer.csproj.nuget.g.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/GameServer.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/GameServer.csproj.nuget.g.targets" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/GameServer/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/GameServer/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/GameServer/obj/rider.project.restore.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LearningLiteNetLib.sln" beforeDir="false" afterPath="$PROJECT_DIR$/LearningLiteNetLib.sln" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/PacketType.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ClientLibrary/PacketType.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/ServerLibrary.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/ServerLibrary.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.deps.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/bin/Debug/net10.0/ServerLibrary.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.csproj.CoreCompileInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ServerLibrary.sourcelink.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ref/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/ref/ServerLibrary.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/refint/ServerLibrary.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/Debug/net10.0/refint/ServerLibrary.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/ServerLibrary.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/ServerLibrary.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/ServerLibrary.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/ServerLibrary.csproj.nuget.g.targets" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/project.packagespec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerLibrary/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerLibrary/obj/rider.project.restore.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/ServerListAPI.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/ServerListAPI.csproj" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/bin/Debug/net10.0/ServerListAPI.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.assets.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ServerListAPI.sourcelink.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ref/ServerListAPI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/ref/ServerListAPI.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/refint/ServerListAPI.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/refint/ServerListAPI.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/Debug/net10.0/rjsmrazor.dswa.cache.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/ServerListAPI.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/ServerListAPI.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/project.packagespec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/rider.project.model.nuget.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ServerListAPI/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ServerListAPI/obj/rider.project.restore.info" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/.signature.p7s" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/Icon.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/LICENSE.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/Microsoft.Bcl.AsyncInterfaces.9.0.1.nupkg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/PACKAGE.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/THIRD-PARTY-NOTICES.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/buildTransitive/net461/Microsoft.Bcl.AsyncInterfaces.targets" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/buildTransitive/net462/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/buildTransitive/net8.0/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/buildTransitive/netcoreapp2.0/Microsoft.Bcl.AsyncInterfaces.targets" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/lib/net462/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/lib/net462/Microsoft.Bcl.AsyncInterfaces.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/lib/netstandard2.0/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/lib/netstandard2.0/Microsoft.Bcl.AsyncInterfaces.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/Microsoft.Bcl.AsyncInterfaces.9.0.1/useSharedDesignerContext.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/.signature.p7s" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/LICENSE.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/System.Buffers.4.5.1.nupkg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/THIRD-PARTY-NOTICES.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/lib/net461/System.Buffers.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/lib/net461/System.Buffers.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/lib/netcoreapp2.0/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/lib/netstandard1.1/System.Buffers.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/lib/netstandard1.1/System.Buffers.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/lib/netstandard2.0/System.Buffers.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/lib/netstandard2.0/System.Buffers.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/lib/uap10.0.16299/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/ref/net45/System.Buffers.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/ref/net45/System.Buffers.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/ref/netcoreapp2.0/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/ref/netstandard1.1/System.Buffers.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/ref/netstandard1.1/System.Buffers.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/ref/netstandard2.0/System.Buffers.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/ref/netstandard2.0/System.Buffers.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/ref/uap10.0.16299/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/useSharedDesignerContext.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Buffers.4.5.1/version.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/.signature.p7s" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/LICENSE.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/System.Memory.4.5.5.nupkg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/THIRD-PARTY-NOTICES.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/lib/net461/System.Memory.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/lib/net461/System.Memory.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/lib/netcoreapp2.1/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/lib/netstandard1.1/System.Memory.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/lib/netstandard1.1/System.Memory.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/lib/netstandard2.0/System.Memory.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/lib/netstandard2.0/System.Memory.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/ref/netcoreapp2.1/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/useSharedDesignerContext.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Memory.4.5.5/version.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/.signature.p7s" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/LICENSE.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/System.Numerics.Vectors.4.5.0.nupkg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/THIRD-PARTY-NOTICES.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/MonoAndroid10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/MonoTouch10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/net46/System.Numerics.Vectors.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/net46/System.Numerics.Vectors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/netcoreapp2.0/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/netstandard1.0/System.Numerics.Vectors.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/netstandard1.0/System.Numerics.Vectors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/netstandard2.0/System.Numerics.Vectors.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/netstandard2.0/System.Numerics.Vectors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/portable-net45+win8+wp8+wpa81/System.Numerics.Vectors.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/portable-net45+win8+wp8+wpa81/System.Numerics.Vectors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/uap10.0.16299/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/xamarinios10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/xamarinmac20/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/xamarintvos10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/lib/xamarinwatchos10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/MonoAndroid10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/MonoTouch10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/net45/System.Numerics.Vectors.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/net45/System.Numerics.Vectors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/net46/System.Numerics.Vectors.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/net46/System.Numerics.Vectors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/netcoreapp2.0/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/netstandard1.0/System.Numerics.Vectors.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/netstandard1.0/System.Numerics.Vectors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/netstandard2.0/System.Numerics.Vectors.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/netstandard2.0/System.Numerics.Vectors.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/uap10.0.16299/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/xamarinios10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/xamarinmac20/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/xamarintvos10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/ref/xamarinwatchos10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/useSharedDesignerContext.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Numerics.Vectors.4.5.0/version.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/.signature.p7s" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/Icon.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/LICENSE.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/System.Runtime.CompilerServices.Unsafe.6.0.0.nupkg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/THIRD-PARTY-NOTICES.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/buildTransitive/netcoreapp2.0/System.Runtime.CompilerServices.Unsafe.targets" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/buildTransitive/netcoreapp3.1/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/lib/net461/System.Runtime.CompilerServices.Unsafe.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/lib/net461/System.Runtime.CompilerServices.Unsafe.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/lib/net6.0/System.Runtime.CompilerServices.Unsafe.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/lib/net6.0/System.Runtime.CompilerServices.Unsafe.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/lib/netcoreapp3.1/System.Runtime.CompilerServices.Unsafe.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/lib/netcoreapp3.1/System.Runtime.CompilerServices.Unsafe.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/lib/netstandard2.0/System.Runtime.CompilerServices.Unsafe.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/lib/netstandard2.0/System.Runtime.CompilerServices.Unsafe.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Runtime.CompilerServices.Unsafe.6.0.0/useSharedDesignerContext.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/.signature.p7s" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/LICENSE.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/System.Threading.Tasks.Extensions.4.5.4.nupkg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/THIRD-PARTY-NOTICES.TXT" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/MonoAndroid10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/MonoTouch10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/net461/System.Threading.Tasks.Extensions.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/net461/System.Threading.Tasks.Extensions.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/netcoreapp2.1/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/netstandard1.0/System.Threading.Tasks.Extensions.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/netstandard1.0/System.Threading.Tasks.Extensions.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/netstandard2.0/System.Threading.Tasks.Extensions.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/netstandard2.0/System.Threading.Tasks.Extensions.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/portable-net45+win8+wp8+wpa81/System.Threading.Tasks.Extensions.dll" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/portable-net45+win8+wp8+wpa81/System.Threading.Tasks.Extensions.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/xamarinios10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/xamarinmac20/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/xamarintvos10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/lib/xamarinwatchos10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/ref/MonoAndroid10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/ref/MonoTouch10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/ref/netcoreapp2.1/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/ref/xamarinios10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/ref/xamarinmac20/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/ref/xamarintvos10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/ref/xamarinwatchos10/_._" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/useSharedDesignerContext.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/System.Threading.Tasks.Extensions.4.5.4/version.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/SharedLibrary/obj/Debug/netstandard2.1/SharedLibrary.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SharedLibrary/obj/Debug/netstandard2.1/SharedLibrary.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SharedLibrary/obj/Debug/netstandard2.1/SharedLibrary.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/SharedLibrary/obj/Debug/netstandard2.1/SharedLibrary.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SharedLibrary/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/SharedLibrary/obj/rider.project.model.nuget.info" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -319,6 +39,11 @@
     <option name="firstShow" value="false" />
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="Version2.0" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -381,7 +106,7 @@
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Version2.0&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Version2.5&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -509,7 +234,8 @@
       <workItem from="1769136817776" duration="8153000" />
       <workItem from="1769200581808" duration="7046000" />
       <workItem from="1769233486104" duration="2603000" />
-      <workItem from="1769288570506" duration="4965000" />
+      <workItem from="1769288570506" duration="6130000" />
+      <workItem from="1769295952076" duration="930000" />
     </task>
     <task id="LOCAL-00001" summary="Adding Split DLL Libraries">
       <option name="closed" value="true" />
@@ -543,7 +269,23 @@
       <option name="project" value="LOCAL" />
       <updated>1769288935096</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Version 2.5 Init Updated Server Archetecture">
+      <option name="closed" value="true" />
+      <created>1769293685242</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1769293685242</updated>
+    </task>
+    <task id="LOCAL-00006" summary="SharedLibrary">
+      <option name="closed" value="true" />
+      <created>1769293719303</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1769293719303</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -557,7 +299,9 @@
     <MESSAGE value="Refactored code to use ServerSpecificDll" />
     <MESSAGE value="int" />
     <MESSAGE value="AuthServer Update" />
-    <option name="LAST_COMMIT_MESSAGE" value="AuthServer Update" />
+    <MESSAGE value="Version 2.5 Init Updated Server Archetecture" />
+    <MESSAGE value="SharedLibrary" />
+    <option name="LAST_COMMIT_MESSAGE" value="SharedLibrary" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
