@@ -1,6 +1,0 @@
-E:\Rider\LearningLiteNetLib\ClassLibrary1\bin\Debug\ClassLibrary1.dll
-E:\Rider\LearningLiteNetLib\ClassLibrary1\bin\Debug\ClassLibrary1.pdb
-E:\Rider\LearningLiteNetLib\ClassLibrary1\obj\Debug\ClassLibrary1.csproj.AssemblyReference.cache
-E:\Rider\LearningLiteNetLib\ClassLibrary1\obj\Debug\ClassLibrary1.csproj.CoreCompileInputs.cache
-E:\Rider\LearningLiteNetLib\ClassLibrary1\obj\Debug\ClassLibrary1.dll
-E:\Rider\LearningLiteNetLib\ClassLibrary1\obj\Debug\ClassLibrary1.pdb
